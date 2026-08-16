@@ -97,6 +97,10 @@
   - Converts long-form content into short video summaries.
   - Auto-captioning and summarization.
 
+- **videos.social**
+  - Turns blogs, PDFs, and prompts into editable faceless videos.
+  - Start free — 1 render included. Packs from $10. 1 credit = 1 render.
+
 - **Runway**
   - AI video editing, generation, and special effects.
   - Background removal, motion tracking, and more.
